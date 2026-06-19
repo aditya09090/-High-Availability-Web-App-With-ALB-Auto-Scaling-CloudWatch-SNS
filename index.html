@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HA Web App — AWS</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      background: #0d1117;
+      color: #c9d1d9;
+      font-family: 'Courier New', monospace;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 48px;
+      max-width: 600px;
+      width: 90%;
+      text-align: center;
+    }
+    h1 { font-size: 32px; color: #58a6ff; margin-bottom: 8px; }
+    .subtitle { color: #8b949e; margin-bottom: 32px; font-size: 14px; }
+    .badge {
+      display: inline-block;
+      background: #1f6feb33;
+      border: 1px solid #1f6feb;
+      color: #58a6ff;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin: 4px;
+    }
+    .meta {
+      margin-top: 32px;
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      padding: 16px;
+      font-size: 13px;
+      color: #3fb950;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>High Availability Web App</h1>
+    <p class="subtitle">Running on AWS — Auto Scaled · Load Balanced · HTTPS</p>
+    <span class="badge">VPC</span>
+    <span class="badge">EC2</span>
+    <span class="badge">ALB</span>
+    <span class="badge">ASG</span>
+    <span class="badge">ACM</span>
+    <span class="badge">Route53</span>
+    <span class="badge">CloudWatch</span>
+    <span class="badge">SNS</span>
+    <div class="meta" id="meta">
+      Loading instance info...
+    </div>
+  </div>
+  <script>
+    // This gets replaced server-side by User Data
+    // The placeholder below is replaced when Apache serves the file
+  </script>
+</body>
+</html>
